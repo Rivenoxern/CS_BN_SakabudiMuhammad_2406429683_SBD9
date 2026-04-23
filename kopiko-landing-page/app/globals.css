@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kopiko-dark: #37220c;
+  --color-kopiko-mid: #7b4c0e;
+  --color-kopiko-light: #986419;
+}
